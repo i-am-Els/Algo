@@ -17,8 +17,8 @@ n - number of data points
 '''
 
 import random
-from cluster import Cluster
-from vector import Vector
+from lib.cluster import Cluster
+from lib.vector import Vector
 
 class KMeans(Cluster):
     def __init__(self, k: int, max_iterations: int=100, data: list['Vector']=None):
